@@ -1145,7 +1145,7 @@ const Categories = memo(() => {
 
       <div className="flex explicit-height-without-topbar-and-padding min-h-0 flex-col">
         <div className="-mt-6 mr-10 shrink-0">
-          <div className="mt-5 flex">
+          <div className="mt-5 flex flex-wrap gap-y-2">
             <span className="relative ml-4">
               <input
                 id="categoryFilterInput"
